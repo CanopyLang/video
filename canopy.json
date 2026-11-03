@@ -22,7 +22,7 @@
         "canopy/dash": "1.0.0 <= v < 2.0.0",
         "canopy/css": "1.0.0 <= v < 2.0.0",
         "canopy/animation": "1.0.0 <= v < 2.0.0",
-        "canopy/headless-ui": "1.0.0 <= v < 2.0.0",
+        "canopy/headless-ui": "1.0.0 <= v < 3.0.0",
         "canopy/keyboard": "1.0.0 <= v < 2.0.0",
         "canopy/debounce-throttle": "1.0.0 <= v < 2.0.0",
         "canopy/web-apis-observers": "1.0.0 <= v < 2.0.0",
